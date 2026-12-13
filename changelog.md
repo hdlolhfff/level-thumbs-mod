@@ -1,3 +1,7 @@
+# v2.6.2
+- Supports Geometry Dash 2.2091 with Geode 6.1.0 on Windows, macOS, and iOS.
+- Restores the pause menu screenshot button for the updated game layout.
+
 # v2.6.1
 - Fixed the error message for bans not showing the full message
 - Fixed Eclipse Menu integration not detecting certain mods
